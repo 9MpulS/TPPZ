@@ -4,55 +4,189 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Інформаційна система доступу до нормативних документів з використанням RAG</title>
-    <meta name="description" content="Розробка спеціалізованої системи доступу до нормативних документів університету на базі технології Retrieval-Augmented Generation (RAG).">
+    <meta name="description" content="Розробка спеціалізованої системи доступу до нормативних документів університету на базі технології Retrieval-Augmented Generation (RAG). Система виконує семантичний гібридний пошук та генерацію точних відповідей.">
+    <meta name="keywords" content="RAG, інформаційна система, нормативні документи, гібридний пошук, векторний пошук, повнотекстовий пошук, LLM">
+    <meta property="og:title" content="Інформаційна система доступу до нормативних документів з використанням RAG">
+    <meta property="og:description" content="Розробка спеціалізованої системи доступу до нормативних документів університету на базі технології RAG.">
+    <meta property="og:type" content="website">
+    
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "headline": "Інформаційна система доступу до нормативних документів з використанням RAG",
+      "author": { "@type": "Person", "name": "В. С. Костюк" },
+      "description": "Розробка спеціалізованої системи доступу до нормативних документів.",
+      "inLanguage": "uk"
+    }
+    </script>
 </head>
 <body>
-    <header role="banner">
-        <h1 id="main-title">Інформаційна система доступу до нормативних документів з використанням RAG</h1>
-        <h2>Information System for Accessing Regulatory Documents Using RAG</h2>
-        <p>Розроблено інформаційну систему у вигляді REST API, яка підтримує індексацію документів та виконує семантичний гібридний пошук. Використання RAG мінімізує галюцинації мовної моделі та генерує точні відповіді з посиланнями на джерела.</p>
+    <div class="background-effects">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+    <!-- Navigation / Header -->
+    <header class="navbar" role="banner">
+        <div class="container nav-content">
+            <div class="logo">SumDU / RAG</div>
+            <nav class="nav-links" aria-label="Main Navigation">
+                <a href="#about">Актуальність</a>
+                <a href="#methodology">Методологія</a>
+                <a href="#results">Результати</a>
+            </nav>
+            <div class="lang-switch">
+                <button class="active" aria-label="Українська версія">UK</button>
+                <button onclick="alert('Англомовна версія буде розроблена в окремій гілці згідно стратегії TBD')" aria-label="English version">EN</button>
+            </div>
+        </div>
     </header>
+
+    <!-- Hero Section -->
     <main role="main">
-        <section aria-labelledby="relevance-title">
-            <h2 id="relevance-title">Актуальність теми</h2>
-            <ul>
-                <li>Сучасна система вищої освіти характеризується значним обсягом нормативних документів...</li>
-                <li>Традиційні пошукові системи вимагають точного формулювання запитів...</li>
-                <li>Впровадження технології RAG дозволяє суттєво підвищити ефективність взаємодії студентів...</li>
-            </ul>
+        <section class="hero" aria-labelledby="main-title">
+            <div class="container hero-content">
+                <span class="badge">Бакалаврська робота • ІН-21</span>
+                <h1 id="main-title" class="animate-up">Інформаційна система доступу до нормативних документів з використанням RAG</h1>
+                <h2 class="subtitle animate-up delay-1">Information System for Accessing Regulatory Documents Using RAG</h2>
+                <p class="description animate-up delay-2">Розроблено інформаційну систему у вигляді REST API, яка підтримує індексацію документів та виконує семантичний гібридний пошук. Використання RAG мінімізує галюцинації мовної моделі та генерує точні відповіді з посиланнями на джерела.</p>
+                <div class="hero-actions animate-up delay-3">
+                    <a href="#about" class="btn btn-primary">Дізнатися більше</a>
+                    <a href="https://github.com/vladkostyuk/rag-thesis" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Переглянути код</a>
+                </div>
+            </div>
         </section>
-        <section aria-labelledby="goal-title">
-            <h2 id="goal-title">Мета дослідження</h2>
-            <p>Розробити інформаційну систему для доступу до нормативних документів університету за допомогою технології RAG, що забезпечує семантичний пошук та мінімізує галюцинації мовної моделі.</p>
-            <h3>Основні завдання дослідження</h3>
-            <ol>
-                <li>Проаналізувати існуючі методи та програмні засоби інтелектуального пошуку інформації.</li>
-                <li>Дослідити ефективність застосування гібридного підходу...</li>
-                <li>Реалізувати алгоритм семантичного переранжування результатів пошуку...</li>
-                <li>Розробити програмний інтерфейс (API) для автоматизації процесів.</li>
-                <li>Протестувати розроблену інформаційну технологію та оцінити якість генерації відповідей.</li>
-            </ol>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title reveal">Актуальність та Мета</h2>
+                <div class="grid-2">
+                    <div class="glass-card reveal">
+                        <div class="icon-wrapper" aria-hidden="true">📊</div>
+                        <h3>Проблематика</h3>
+                        <p>Сучасна система вищої освіти характеризується значним обсягом нормативних документів. Традиційні пошукові системи вимагають точного формулювання запитів, а інформація часто розпорошена.</p>
+                        <p>Впровадження технології RAG дозволяє суттєво підвищити ефективність взаємодії студентів з інформаційними ресурсами.</p>
+                    </div>
+                    <div class="glass-card reveal delay-1">
+                        <div class="icon-wrapper" aria-hidden="true">🎯</div>
+                        <h3>Головна мета</h3>
+                        <p>Розробити інформаційну систему для доступу до нормативних документів університету за допомогою технології RAG, що забезпечує семантичний пошук та мінімізує галюцинації мовної моделі.</p>
+                    </div>
+                </div>
+
+                <div class="tasks-container reveal">
+                    <h3>Основні завдання дослідження</h3>
+                    <ul class="task-list">
+                        <li>Проаналізувати існуючі методи та програмні засоби інтелектуального пошуку інформації.</li>
+                        <li>Дослідити ефективність застосування гібридного підходу до індексації даних (векторний + повнотекстовий пошук).</li>
+                        <li>Реалізувати алгоритм семантичного переранжування результатів пошуку (reranking).</li>
+                        <li>Розробити програмний інтерфейс (API) для автоматизації процесів.</li>
+                        <li>Протестувати систему на реальних сценаріях та оцінити якість відповідей.</li>
+                    </ul>
+                </div>
+            </div>
         </section>
-        <section aria-labelledby="methodology-title">
-            <h2 id="methodology-title">Опис методології (як це працює)</h2>
-            <p>Система базується на двоетапній архітектурі: гібридний пошук із подальшим оцінюванням релевантності великою мовною моделлю.</p>
-            <p>Реалізовано розбиття документів на чанки з перекриттям, розширення запитів, LLM-ранжування та промпт-інжиніринг.</p>
+
+        <!-- Methodology Section -->
+        <section id="methodology" class="section alt-bg">
+            <div class="container">
+                <h2 class="section-title reveal">Методологія та Архітектура</h2>
+                <div class="methodology-grid">
+                    <div class="methodology-text reveal">
+                        <p>Система базується на двоетапній архітектурі: <strong>гібридний пошук</strong> із подальшим оцінюванням релевантності <strong>великою мовною моделлю</strong> (LLM).</p>
+                        <p>Реалізовано пайплайн обробки даних:</p>
+                        <ul class="feature-list">
+                            <li>Розбиття документів на чанки з перекриттям</li>
+                            <li>Векторизація та індексація</li>
+                            <li>Розширення користувацьких запитів (Query Expansion)</li>
+                            <li>Синтез відповіді з посиланнями на джерела (Prompt Engineering)</li>
+                        </ul>
+                    </div>
+                    <div class="methodology-visual glass-card reveal delay-1" aria-hidden="true">
+                        <div class="arch-diagram">
+                            <div class="node">User Query</div>
+                            <div class="arrow">↓</div>
+                            <div class="node split">
+                                <div>Vector DB</div>
+                                <div>Elasticsearch</div>
+                            </div>
+                            <div class="arrow">↓</div>
+                            <div class="node accent">Cross-Encoder Reranking</div>
+                            <div class="arrow">↓</div>
+                            <div class="node output">LLM Output + Citations</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
-        <section aria-labelledby="results-title">
-            <h2 id="results-title">Очікувані результати (Практичне застосування)</h2>
-            <ul>
-                <li>Запропонована інформаційна технологія реалізована у вигляді мікросервісу (API)...</li>
-                <li>Впровадження системи здатне автоматизувати процес консультаційної підтримки студентів.</li>
-                <li>Підхід забезпечує високу релевантність відповідей, прозорість джерел, зменшення галюцинацій.</li>
-            </ul>
+
+        <!-- Results Section -->
+        <section id="results" class="section">
+            <div class="container">
+                <h2 class="section-title reveal">Очікувані результати</h2>
+                <div class="grid-3">
+                    <div class="glass-card result-card reveal">
+                        <div class="h-icon" aria-hidden="true">⚙️</div>
+                        <h4>Мікросервісна архітектура</h4>
+                        <p>Технологія реалізована у вигляді REST API, що дозволяє її інтеграцію в існуючі цифрові платформи (веб-сайти, Telegram-боти).</p>
+                    </div>
+                    <div class="glass-card result-card reveal delay-1">
+                        <div class="h-icon" aria-hidden="true">🤖</div>
+                        <h4>Автоматизація підтримки</h4>
+                        <p>Впровадження системи здатне радикально змінити та автоматизувати процес консультаційної підтримки студентів університету.</p>
+                    </div>
+                    <div class="glass-card result-card reveal delay-2">
+                        <div class="h-icon" aria-hidden="true">💡</div>
+                        <h4>Висока точність</h4>
+                        <p>Підхід забезпечує високу релевантність відповідей, прозорість джерел інформації та зводить кількість галюцинацій майже до нуля.</p>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
-    <footer role="contentinfo">
-        <h2 id="contacts-title">Контакти та інформація</h2>
-        <p><strong>Автор:</strong> В. С. Костюк, здобувач гр. ІН-21</p>
-        <p><strong>Науковий керівник:</strong> Б. О. Кузіков</p>
-        <p><strong>Університет:</strong> Сумський державний університет, Факультет електроніки та інформаційних технологій</p>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="f-logo">SumDU / CS</div>
+                    <p class="f-desc">Сумський державний університет<br>Факультет електроніки та інформаційних технологій<br>Кафедра комп’ютерних наук</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Автор роботи</h3>
+                    <p><strong>Костюк В. С.</strong></p>
+                    <p>Здобувач вищої освіти гр. ІН-21</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Науковий керівник</h3>
+                    <p><strong>Кузіков Б. О.</strong></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 В. С. Костюк. Розроблено в рамках бакалаврської роботи з дотриманням Trunk-Based Development.</p>
+            </div>
+        </div>
     </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        });
+    </script>
 </body>
 </html>
