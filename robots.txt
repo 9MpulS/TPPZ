@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://9MpulS.github.io/TPPZ/sitemap.xml
